@@ -1,0 +1,1 @@
+<?php if(__FILE__ == $_SERVER['SCRIPT_FILENAME'])die();?><div class="alert ko"><div class="title"><?=lang('NO-VALID-QR')?></div><div class="text"><?=lang('NO-VALID-QR-TXT')?></div><div class="buttons"><div class="btn" data-act="go,/mission-<?=$idm?>/"><?=lang('OK')?></div></div></div>

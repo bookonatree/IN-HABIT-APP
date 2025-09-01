@@ -1,0 +1,1 @@
+<?php if(__FILE__ == $_SERVER['SCRIPT_FILENAME'])die();?><div class="alert ko"><div class="title"><?=lang('NO-GPS')?></div><div class="text"><?=lang('NO-GPS-TXT')?></div><div class="buttons"><div class="btn" data-act="closealert"><?=lang('OK')?></div></div></div>

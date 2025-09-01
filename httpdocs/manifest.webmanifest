@@ -1,0 +1,27 @@
+{
+    "short_name": "In-Habit",
+    "name": "In-Habit",
+    "description": "Applicazione Progetto In-Habit",
+    "icons": [
+        {
+            "src": "/img/ico128.png?v=0.1",
+            "type": "image/png",
+            "sizes": "128x128"
+        },
+        {
+            "src": "/img/ico192.png?v=0.1",
+            "type": "image/png",
+            "sizes": "192x192"
+        },
+        {
+            "src": "/img/ico512.png?v=0.1",
+            "type": "image/png",
+            "sizes": "512x512"
+        }
+    ],
+    "start_url": "/",
+    "background_color": "#24ADEA",
+    "theme_color": "#24ADEA",
+    "display": "standalone",
+    "orientation":  "portrait"
+}

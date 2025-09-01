@@ -1,0 +1,1 @@
+<?php if(__FILE__ == $_SERVER['SCRIPT_FILENAME'])die();if(!isset($inhabit))die();if(isset($_GET['tag']))$tag = $_GET['tag'];else $tag='';if(isset($_GET['lang']))$lang = $_GET['lang'];else $lang='en';if($tag=='')$inhabit->redirect('/');$html = $inhabit->getPage($tag,$lang);if($html===false)$inhabit->redirect('/');?><div class="page"><?=$html?></div>

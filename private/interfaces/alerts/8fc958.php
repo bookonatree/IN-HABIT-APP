@@ -1,0 +1,1 @@
+<?php if(__FILE__ == $_SERVER['SCRIPT_FILENAME'])die();?><div class="alert"><div class="title"><?=lang('CONGRATULATION')?></div><div class="text"><?=lang('SURVEY-SUCCESS')?></div><div class="buttons"><div class="btn" data-act="go,/mission-<?=$idm?>/"><?=lang('OK')?></div></div></div>

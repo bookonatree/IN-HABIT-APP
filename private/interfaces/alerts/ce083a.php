@@ -1,0 +1,1 @@
+<?php if(__FILE__ == $_SERVER['SCRIPT_FILENAME'])die();?><div class="alert"><div class="title">Ops...</div><div class="text"><?=lang('INTERNAL-ERROR')?></div><div class="buttons"><div class="btn" data-act="go,/mission-<?=$idm?>/"><?=lang('OK')?></div></div></div>
